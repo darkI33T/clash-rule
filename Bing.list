@@ -1,0 +1,9 @@
+payload:
+  - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,bing.net
+  - DOMAIN-SUFFIX,bingapis.com
+  - DOMAIN-SUFFIX,bingvisualsearch.com
+  - DOMAIN,copilot.microsoft.com
+  - DOMAIN-SUFFIX,microsoftads.com
+  - DOMAIN-SUFFIX,msn.cn
+  - DOMAIN-SUFFIX,msn.com
